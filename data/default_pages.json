@@ -1,0 +1,197 @@
+{
+    "general": {
+        "description": "일반 검색 및 기본 시작점",
+        "pages": [
+            {
+                "name": "Google",
+                "url": "https://www.google.com",
+                "use_for": "일반 검색, 정보 탐색"
+            },
+            {
+                "name": "Naver",
+                "url": "https://www.naver.com",
+                "use_for": "한국어 검색, 블로그, 뉴스"
+            },
+            {
+                "name": "DuckDuckGo",
+                "url": "https://duckduckgo.com",
+                "use_for": "프라이버시 검색"
+            }
+        ]
+    },
+    "travel": {
+        "description": "여행 관련 정보",
+        "pages": [
+            {
+                "name": "Google Flights",
+                "url": "https://www.google.com/travel/flights",
+                "use_for": "항공권 검색"
+            },
+            {
+                "name": "Skyscanner",
+                "url": "https://www.skyscanner.co.kr",
+                "use_for": "항공권 가격 비교"
+            },
+            {
+                "name": "Booking.com",
+                "url": "https://www.booking.com",
+                "use_for": "호텔 예약"
+            },
+            {
+                "name": "Agoda",
+                "url": "https://www.agoda.com",
+                "use_for": "아시아 호텔 예약"
+            },
+            {
+                "name": "TripAdvisor",
+                "url": "https://www.tripadvisor.com",
+                "use_for": "관광지, 맛집 후기"
+            },
+            {
+                "name": "Google Maps",
+                "url": "https://www.google.com/maps",
+                "use_for": "장소 검색, 맛집"
+            }
+        ]
+    },
+    "shopping": {
+        "description": "쇼핑 및 가격 비교",
+        "pages": [
+            {
+                "name": "Coupang",
+                "url": "https://www.coupang.com",
+                "use_for": "한국 쇼핑"
+            },
+            {
+                "name": "Naver Shopping",
+                "url": "https://shopping.naver.com",
+                "use_for": "가격 비교"
+            },
+            {
+                "name": "Amazon",
+                "url": "https://www.amazon.com",
+                "use_for": "해외 쇼핑"
+            },
+            {
+                "name": "11번가",
+                "url": "https://www.11st.co.kr",
+                "use_for": "한국 쇼핑"
+            },
+            {
+                "name": "Danawa",
+                "url": "https://www.danawa.com",
+                "use_for": "전자제품 가격 비교"
+            }
+        ]
+    },
+    "tech": {
+        "description": "기술 및 제품 정보",
+        "pages": [
+            {
+                "name": "Samsung",
+                "url": "https://www.samsung.com/kr",
+                "use_for": "삼성 제품 정보"
+            },
+            {
+                "name": "Apple Korea",
+                "url": "https://www.apple.com/kr",
+                "use_for": "애플 제품 정보"
+            },
+            {
+                "name": "GitHub",
+                "url": "https://github.com",
+                "use_for": "오픈소스, 코드"
+            },
+            {
+                "name": "Stack Overflow",
+                "url": "https://stackoverflow.com",
+                "use_for": "프로그래밍 Q&A"
+            }
+        ]
+    },
+    "job": {
+        "description": "취업 및 채용 정보",
+        "pages": [
+            {
+                "name": "LinkedIn",
+                "url": "https://www.linkedin.com",
+                "use_for": "채용 정보, 네트워킹"
+            },
+            {
+                "name": "Wanted",
+                "url": "https://www.wanted.co.kr",
+                "use_for": "IT 채용"
+            },
+            {
+                "name": "Saramin",
+                "url": "https://www.saramin.co.kr",
+                "use_for": "한국 채용"
+            },
+            {
+                "name": "Glassdoor",
+                "url": "https://www.glassdoor.com",
+                "use_for": "연봉 정보, 회사 리뷰"
+            }
+        ]
+    },
+    "news": {
+        "description": "뉴스 및 시사",
+        "pages": [
+            {
+                "name": "Naver News",
+                "url": "https://news.naver.com",
+                "use_for": "한국 뉴스"
+            },
+            {
+                "name": "Google News",
+                "url": "https://news.google.com",
+                "use_for": "글로벌 뉴스"
+            },
+            {
+                "name": "Yonhap News",
+                "url": "https://www.yna.co.kr",
+                "use_for": "속보, 시사"
+            }
+        ]
+    },
+    "finance": {
+        "description": "금융 및 경제",
+        "pages": [
+            {
+                "name": "Naver Finance",
+                "url": "https://finance.naver.com",
+                "use_for": "주식, 환율"
+            },
+            {
+                "name": "Yahoo Finance",
+                "url": "https://finance.yahoo.com",
+                "use_for": "미국 주식"
+            },
+            {
+                "name": "Investing.com",
+                "url": "https://www.investing.com",
+                "use_for": "글로벌 금융"
+            }
+        ]
+    },
+    "weather": {
+        "description": "날씨 정보",
+        "pages": [
+            {
+                "name": "Weather.com",
+                "url": "https://weather.com",
+                "use_for": "글로벌 날씨"
+            },
+            {
+                "name": "Naver Weather",
+                "url": "https://weather.naver.com",
+                "use_for": "한국 날씨"
+            },
+            {
+                "name": "기상청",
+                "url": "https://www.weather.go.kr",
+                "use_for": "한국 공식 날씨"
+            }
+        ]
+    }
+}

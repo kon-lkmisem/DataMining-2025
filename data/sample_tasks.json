@@ -1,0 +1,27 @@
+[
+    {
+        "id": 1,
+        "task": "Search for 'LangGraph tutorial' on Google",
+        "url": "https://www.google.com"
+    },
+    {
+        "id": 2,
+        "task": "Find the Wikipedia article about 'Artificial Intelligence'",
+        "url": "https://www.wikipedia.org"
+    },
+    {
+        "id": 3,
+        "task": "Search for 'Python programming' on Google and click the first result",
+        "url": "https://www.google.com"
+    },
+    {
+        "id": 4,
+        "task": "Go to GitHub and search for 'langgraph' repository",
+        "url": "https://github.com"
+    },
+    {
+        "id": 5,
+        "task": "Find the weather forecast for Seoul on Google",
+        "url": "https://www.google.com"
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "name": "날씨 비교 (간단)",
+        "description": "두 도시의 날씨 비교 - 단순 검색",
+        "task": "서울과 부산의 오늘 날씨 비교",
+        "expected_subtasks": 2,
+        "difficulty": "쉬움"
+    },
+    {
+        "id": 2,
+        "name": "인물 정보 (간단)",
+        "description": "두 인물의 기본 정보 비교",
+        "task": "일론 머스크와 제프 베조스의 재산 비교",
+        "expected_subtasks": 2,
+        "difficulty": "쉬움"
+    },
+    {
+        "id": 3,
+        "name": "회사 정보 (간단)",
+        "description": "두 회사의 주가 비교",
+        "task": "삼성전자와 SK하이닉스 현재 주가",
+        "expected_subtasks": 2,
+        "difficulty": "쉬움"
+    },
+    {
+        "id": 4,
+        "name": "스포츠 정보 (간단)",
+        "description": "축구팀 순위 정보",
+        "task": "프리미어리그 현재 순위 TOP 3",
+        "expected_subtasks": 1,
+        "difficulty": "매우 쉬움"
+    },
+    {
+        "id": 5,
+        "name": "영화 정보 (간단)",
+        "description": "현재 상영 영화 정보",
+        "task": "이번 주 한국 박스오피스 1위 영화",
+        "expected_subtasks": 1,
+        "difficulty": "매우 쉬움"
+    },
+    {
+        "id": 6,
+        "name": "환율 정보 (간단)",
+        "description": "현재 환율 조회",
+        "task": "오늘 달러 환율과 엔화 환율",
+        "expected_subtasks": 2,
+        "difficulty": "쉬움"
+    }
+]
